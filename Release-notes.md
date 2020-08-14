@@ -1,5 +1,9 @@
 ## [EntityFramework package]
 
+### [1.0.0]
+- Released version with changes explained in rc versions
+- Fixed error when casting default repositories
+
 ### [1.0.0-rc.1]
 - Removed restriction on CommonNET IKeyable interface
 - Provided default implementations for Guid Keys
@@ -15,6 +19,10 @@
 
 
 ## [Abstractions package]
+
+### [1.0.0]
+- Released version with changes explained in rc versions
+- Fixed error when casting default repositories
 
 ### [1.0.0-rc.1]
 - Removed restriction on CommonNET IKeyable interface
