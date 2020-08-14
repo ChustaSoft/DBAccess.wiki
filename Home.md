@@ -79,5 +79,4 @@ If another key type is used in the context, then you can register the specific I
 
 ## Example of a Service using it   
 
-`
-`
+Examples are provided [here](https://github.com/ChustaSoft/DBAccess/blob/master/ChustaSoft.Tools.DBAccess.Examples/ServiceExample.cs) in the repo
