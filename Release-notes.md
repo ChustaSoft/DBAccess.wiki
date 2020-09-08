@@ -31,6 +31,7 @@
 - Added new abstractios for Builder filtering Actions, improving queries syntax
 - Descending sort added
 - IAsyncRepository adds support for IAsyncEnumerable on .NET Core 3.1
+- Query property exposed from IReadonlyRepository
 
 ### [1.0.0]
 - Released version with changes explained in rc versions
