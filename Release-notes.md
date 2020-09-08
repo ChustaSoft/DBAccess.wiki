@@ -1,5 +1,12 @@
 ## [EntityFramework package]
 
+### [2.0.0]
+- Added new abstractios for Builder filtering Actions, improving queries syntax
+- Added TakeFrom method allowing to filter starting from a condition, being discriminator entitie inclusive or not
+- Descending sort added
+- Full CRUD implementation for AsyncRepositories
+- IAsyncRepository adds support for IAsyncEnumerable on .NET Core 3.1
+
 ### [1.0.0]
 - Released version with changes explained in rc versions
 - Fixed error when casting default repositories
@@ -19,6 +26,11 @@
 
 
 ## [Abstractions package]
+
+### [2.0.0]
+- Added new abstractios for Builder filtering Actions, improving queries syntax
+- Descending sort added
+- IAsyncRepository adds support for IAsyncEnumerable on .NET Core 3.1
 
 ### [1.0.0]
 - Released version with changes explained in rc versions
