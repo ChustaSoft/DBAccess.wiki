@@ -80,3 +80,16 @@ If another key type is used in the context, then you can register the specific I
 ## Example of a Service using it   
 
 Examples are provided [here](https://github.com/ChustaSoft/DBAccess/blob/master/ChustaSoft.Tools.DBAccess.Examples/ServiceExample.cs) in the repo
+
+## Using the MongoDb implementation
+
+Transactions are only supported for replica sets. Perform the following steps to convert a standalone Mongo server to a replica set:
+
+- Edit the file `mongod.cfg` (for windows installations typically located in `C:\Program Files\MongoDB\Server\4.2\bin`) and make sure it contains the following lines:
+  ```yaml
+  #replication:
+  replication:
+    replSetName: rs0
+  ```
+- Restart the MongoDb Server process
+- Execute the following command in a Mongo shell: `rs.initiate()`.
