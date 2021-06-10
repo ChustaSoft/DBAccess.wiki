@@ -1,5 +1,11 @@
 ## [EntityFramework package]
 
+### [2.0.2]
+- Allowed Queryables from AsyncRepository
+
+### [2.0.1]
+- GetSingleAsync Behaviour align on IAsyncRepository like in IRepository
+
 ### [2.0.0]
 - Added new abstractios for Builder filtering Actions, improving queries syntax
 - Added TakeFrom method allowing to filter starting from a condition, being discriminator entitie inclusive or not
