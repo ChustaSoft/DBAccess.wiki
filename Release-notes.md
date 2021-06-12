@@ -1,5 +1,10 @@
 ## [EntityFramework package]
 
+### [3.0.0]
+- Added support to .NET 5.0
+- SelectablePropertiesBuilder refactorized, syntax in queries changed
+- Documentation improved
+
 ### [2.0.2]
 - Allowed Queryables from AsyncRepository
 
@@ -32,6 +37,11 @@
 
 
 ## [Abstractions package]
+
+### [3.0.0]
+- Added support to .NET 5.0
+- SelectablePropertiesBuilder refactorized, syntax in queries changed
+- Documentation improved
 
 ### [2.0.0]
 - Added new abstractios for Builder filtering Actions, improving queries syntax
