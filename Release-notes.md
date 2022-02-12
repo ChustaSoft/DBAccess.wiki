@@ -1,5 +1,7 @@
 ## [EntityFramework package]
 
+_From versions > [3.0.0] please check it [changelog](https://github.com/ChustaSoft/DBAccess/blob/master/README.md) file._
+
 ### [3.0.0]
 - Added support to .NET 5.0
 - SelectablePropertiesBuilder refactorized, syntax in queries changed
